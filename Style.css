@@ -1,0 +1,668 @@
+/* =========================
+GLOBAL SETTINGS
+========================= */
+
+
+*{
+
+margin:0;
+
+padding:0;
+
+box-sizing:border-box;
+
+font-family:Arial, sans-serif;
+
+}
+
+
+body{
+
+background:white;
+
+color:#333;
+
+}
+
+
+/* Muundo mkuu wa Header */
+.main-header {
+    background-color: #052659; /* Rangi yako ya bluu */
+    padding: 20px 40px;
+    display: flex;
+    flex-direction: column; /* Inalazimisha Mstari wa Juu na wa Chini wajipange wima (stack vertically) */
+    gap: 20px; /* Nafasi kati ya sehemu ya juu na sehemu ya menu */
+}
+
+/* 1. MSTARI WA JUU (LOGO - MAANDISHI - LOGO) */
+.header-top {
+    display: flex;
+    justify-content: space-between; /* Inatupa space sawasawa: Kushoto, Katikati, na Kulia */
+    align-items: center; /* Inaziweka zote katikati kwa kwenda chini (vertical center) */
+    width: 100%;
+}
+
+/* Saizi ya Logo zote mbili */
+.header-logo {
+    width: 90px;  /* Rekebisha saizi hapa kulingana na picha zako */
+    height: auto;
+    object-fit: contain;
+}
+
+/* Kupanga Maandishi ya Katikati */
+.header-title-container {
+    text-align: center; /* Inaleta maandishi yote katikati kabisa */
+    color: #ffffff; /* Rangi ya maandishi (Nyeupe) */
+    flex: 1; /* Inafanya maandishi yachukue nafasi yote ya katikati */
+    padding: 0 20px;
+}
+
+/* Mitindo ya Maandishi */
+.header-title-container h1 {
+    font-size: 1.5rem; /* Ukubwa wa kichwa kikuu */
+    margin: 0;
+    font-weight: bold;
+}
+
+.header-title-container h2 {
+    font-size: 1.2rem;
+    margin: 5px 0 0 0;
+    color: #ffc107; /* Unaweza kuweka rangi ya njano/dhahabu kidogo ili ivutie */
+}
+
+.header-title-container h3 {
+    font-size: 1rem;
+    margin: 5px 0 0 0;
+    opacity: 0.9;
+}
+
+
+/* 2. MSTARI WA CHINI (MENU ZA BUTTONS) */
+.header-bottom {
+    display: flex;
+    justify-content: center; /* Inahakikisha menu inakaa katikati ya ukurasa */
+    width: 100%;
+    border-top: 1px solid rgba(255, 255, 255, 0.1); /* Mstari mwembamba wa kutenganisha juu na chini */
+    padding-top: 15px;
+}
+
+/* Kupanga Button zenyewe */
+.nav-links {
+    display: flex;
+    justify-content: center;
+    gap: 15px; /* Nafasi kati ya button na button */
+    flex-wrap: wrap; /* Kama screen ikiwa ndogo, button zishuke chini zenyewe bila kuharibika */
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: #ffffff;
+    background-color: #1e3d59; /* Rangi ya kwanza ya button (giza kidogo ili ionekane vizuri kwenye bluu) */
+    padding: 8px 18px;
+    border-radius: 5px;
+    font-weight: bold;
+    font-size: 0.9rem;
+    transition: all 0.3s ease;
+}
+
+/* Inapopitishiwa panya */
+.nav-links a:hover {
+    background-color: #ffc107; /* Inabadilika kuwa ya njano/dhahabu */
+    color: #052659; /* Maandishi yanakuwa ya bluu ya giza */
+}
+
+/* Button iliyo active */
+.nav-links a.active {
+    background-color: #ffc107;
+    color: #052659;
+}
+/* =========================
+HEADER
+========================= */
+/*
+
+header{
+
+background:#002147;
+
+color:white;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+padding:20px 40px;
+
+}
+
+
+
+.logo h1{
+
+color:#D4A017;
+
+}
+
+
+
+nav ul{
+
+display:flex;
+
+list-style:none;
+
+gap:20px;
+
+}
+
+
+
+nav a{
+
+color:white;
+
+text-decoration:none;
+
+}
+
+
+
+nav a:hover{
+
+color:#D4A017;
+
+}
+
+*/
+
+.admin-btn{
+
+background:#D4A017;
+
+color:#002147;
+
+padding:10px 15px;
+
+text-decoration:none;
+
+border-radius:5px;
+
+}
+
+
+
+
+/* =========================
+HERO
+========================= */
+
+
+.hero{
+
+background:#7ba63c;
+
+color:rgb(20, 67, 82);
+
+text-align:center;
+
+padding:10px 20px;
+
+}
+
+
+.hero h1{
+
+font-size:20px;
+
+color:#D4A017;
+
+}
+
+
+
+.hero button{
+
+margin-top:20px;
+
+padding:15px 30px;
+
+background:#D4A017;
+
+border:none;
+
+cursor:pointer;
+
+}
+
+
+
+
+/* =========================
+GRID
+========================= */
+
+/* Muundo mkuu: Kushoto (content yenye kadi) na Kulia (sidebar) */
+main {
+    display: grid;
+    grid-template-columns: 2.5fr 0.5fr; /* Tunampa kushoto nafasi kubwa zaidi ili kadi zitawale */
+    gap: 30px;
+    padding: 40px;
+    background-color: #09284a; /* Rangi yako ya giza */
+    align-items: start; /* Inazuia sidebar isivutike kurefuka bure kwenda chini */
+}
+
+/* Container ya kadi zote nne */
+.cards-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* Mbili kushoto, mbili kulia */
+    gap: 20px; /* Nafasi kati ya kadi na kadi */
+    width: 100%;
+    color: #ffffff;
+}
+
+.container{
+    width:100%;
+    padding:20px;
+    box-sizing:border-box;
+}
+
+/* Kadi moja moja */
+.info-card {
+    background-color: #176192; /* Rangi ya kadi yako (giza) au weka nyeupe kama unavyopendelea */
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: 250px; /* Inahakikisha kadi zote zina urefu unaofanana */
+}
+
+/* Kwa ajili ya kadi zenye picha tu */
+.card-img {
+    width: 100%;
+    height: 100px;
+    object-fit: cover; /* Inafanya picha ijitengeneze yenyewe bila kukatika sura */
+    border-radius: 8px;
+}
+
+.slider{
+    position:relative;
+    width:100%;
+    height:220px;
+    overflow:hidden;
+    border-radius:10px;
+}
+
+.slide{
+    position:absolute;
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    opacity:0;
+    transition:opacity 1s ease-in-out;
+}
+
+.slide.active{
+    opacity:1;
+}
+
+
+
+.caption{
+    position:absolute;
+    bottom:30px;
+    left:30px;
+    color:white;
+    opacity:0;
+    transform:translateX(-60px);
+    transition:all 1s ease;
+}
+
+.slide.active .caption{
+    opacity:1;
+    transform:translateX(0);
+}
+
+.caption h2{
+    font-size:32px;
+    margin-bottom:10px;
+}
+
+.caption p{
+    font-size:18px;
+}
+
+/* Sidebar upande wa kulia */
+.sidebar {
+    background-color: #189c8f; /* Rangi nzuri ya sidebar */
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 6px 12px rgba(183, 85, 85, 0.3);
+    color: #9ca027;
+}
+
+
+/* Responsive: Kama mtumiaji anatumia Simu, kadi zijipange moja baada ya nyingine kwenda chini */
+@media (max-width: 900px) {
+    .cards-container {
+        grid-template-columns: repeat(2, 1fr); /* Zinakuwa mbili mbili kwenye tablet */
+    }
+}
+
+@media (max-width: 600px) {
+    .cards-container {
+        grid-template-columns: 1fr; /* Inakuwa moja moja kwenye simu ndogo */
+    }
+}
+
+
+
+/* =========================
+SIDEBAR
+========================= */
+
+aside{
+    background:#f4f4f4;
+    padding:15px;
+    border-radius:10px;
+    width:100%;
+    box-sizing:border-box;
+}
+
+.announcement{
+
+background:#0E2149;
+
+padding:10px;
+
+margin-bottom:10px;
+
+border-left:4px solid #D4A017;
+
+height:120px;
+
+overflow:hidden;
+
+}
+
+
+
+/* =========================
+FOOTER
+========================= */
+
+
+footer{
+
+background:#031325;
+
+color:rgb(90, 77, 77);
+
+text-align:center;
+
+padding:10px;
+
+}
+
+
+
+
+
+/* MOBILE */
+
+@media(max-width:900px){
+
+
+header{
+
+flex-direction:column;
+
+}
+
+
+
+nav ul{
+
+flex-direction:column;
+
+margin-top:20px;
+
+}
+
+
+main{
+
+grid-template-columns:1fr;
+
+}
+
+
+}
+
+.cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+
+gap:20px;
+
+}
+
+
+.card{
+
+background:white;
+
+padding:20px;
+
+text-align:center;
+
+border-radius:10px;
+
+box-shadow:0 5px 15px rgba(0,0,0,0.2);
+
+border-top:5px solid #D4A017;
+
+}
+
+
+.card img{
+
+border-radius:50%;
+
+margin-bottom:15px;
+
+}
+
+
+.card h3{
+
+color:#002147;
+
+}
+.gallery{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+gap:20px;
+
+}
+
+
+.gallery img{
+
+width:100%;
+
+height:200px;
+
+object-fit:cover;
+
+border-radius:10px;
+
+border:3px solid #D4A017;
+
+}
+.gallery div{
+
+background:white;
+
+padding:15px;
+
+border-radius:10px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+text-align:center;
+
+}
+
+
+.gallery h3{
+
+color:#002147;
+
+margin-top:10px;
+
+}
+@media(max-width:600px){
+
+
+nav ul{
+
+display:none;
+
+}
+
+
+
+header{
+
+padding:20px;
+
+}
+
+
+
+.hero h1{
+
+font-size:30px;
+
+}
+
+
+
+main{
+
+padding:20px;
+
+}
+
+
+
+.card{
+
+width:100%;
+
+}
+
+
+
+}
+.card{
+
+transition:0.3s;
+
+}
+
+
+
+.card:hover{
+
+transform:translateY(-10px);
+
+}
+
+
+
+.hero{
+
+animation:fade 2s;
+
+}
+
+
+
+@keyframes fade{
+
+
+from{
+
+opacity:0;
+
+}
+
+
+to{
+
+opacity:1;
+
+}
+
+
+}
+.logo{
+
+display:flex;
+
+align-items:center;
+
+gap:15px;
+
+}
+
+
+.logo img{
+
+border-radius:50%;
+
+}
+/* 1. Kupanga button ziwe mstari mmoja na kuziwekea nafasi */
+.nav-links {
+    display: flex;
+    gap: 15px; /* Nafasi kati ya button na button */
+    list-style: none;
+    align-items: center;
+}
+
+/* 2. Kuzifanya link zionekane kama Button */
+.nav-links a {
+    text-decoration: none; /* Inafuta ule mstari wa chini wa link */
+    color: #ffffff; /* Rangi ya maandishi (Nyeupe) */
+    background-color: #007bff; /* Rangi ya nyuma ya button (Bluu) */
+    padding: 10px 20px; /* Nafasi ya ndani (Juu/Chini px, Kushoto/Kulia px) */
+    border-radius: 5px; /* Inazungusha kona ziwe laini */
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease; /* Madoido ya kubadilika */
+    display: inline-block;
+}
+
+/* 3. Button inavyotakiwa kubadilika panya (mouse) ikipita juu yake (Hover) */
+.nav-links a:hover {
+    background-color: #0056b3; /* Rangi ya bluu iliyoiva zaidi */
+    transform: translateY(-2px); /* Inanyanyuka juu kidogo kumpa mtumiaji hisia kuwa imebonyezwa */
+}
+
+/* 4. Muonekano maalum kwa ajili ya button iliyo hai (Active Page - mfano About) */
+.nav-links a.active {
+    background-color: #19201b; /* Rangi ya Kijani kwa page uliyopo sasa hivi */
+    box-shadow: 0px 4px 8px rgba(0, 0, 0, 0.2); /* Kivuli kidogo chini ya button iliyo active */
+}

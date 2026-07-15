@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Manage Gallery</title>
+
+<link rel="stylesheet" href="Admin.css">
+
+</head>
+
+
+<body>
+
+
+<header class="admin-header">
+
+
+<h1>
+Manage Gallery
+</h1>
+
+
+<a href="Dashboard.html" class="btn">
+Dashboard
+</a>
+
+
+</header>
+
+
+
+
+<div class="admin-content">
+
+
+<h2>Add New Image</h2>
+
+
+
+<input 
+type="text"
+id="imageTitle"
+placeholder="Image Caption">
+
+
+
+<input 
+type="text"
+id="imageURL"
+placeholder="Image Path e.g images/gallery/photo1.jpg">
+
+
+
+<button class="btn" onclick="addImage()">
+
+Save Image
+
+</button>
+
+
+
+
+<h2>
+Gallery Images
+</h2>
+
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>Image</th>
+
+<th>Caption</th>
+
+<th>Action</th>
+
+</tr>
+
+
+</thead>
+
+
+
+<tbody id="galleryTable">
+
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+
+
+
+<script src="Gallery.js"></script>
+
+<script src="Admin_auth.js"></script>
+
+<script>
+
+checkAdmin();
+
+</script>
+
+</body>
+
+</html>

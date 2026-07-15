@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+
+<html>
+
+<head>
+
+<title>Manage Events</title>
+
+<link rel="stylesheet" href="Admin.css">
+
+</head>
+
+
+<body>
+
+
+<header class="admin-header">
+
+<h1>
+Manage Events
+</h1>
+
+
+<a href="Dashboard.html" class="btn">
+Dashboard
+</a>
+
+</header>
+
+
+
+
+<div class="admin-content">
+
+
+<h2>Add New Event</h2>
+
+
+<input 
+type="text"
+id="eventTitle"
+placeholder="Event Title">
+
+
+
+<input 
+type="date"
+id="eventDate">
+
+
+
+<input 
+type="text"
+id="eventVenue"
+placeholder="Event Venue">
+
+
+
+<textarea
+id="eventDescription"
+placeholder="Event Description">
+</textarea>
+
+
+
+
+<input
+type="text"
+id="eventImage"
+placeholder="Image URL e.g images/events/event.jpg">
+
+
+
+<button class="btn" onclick="addEvent()">
+
+Save Event
+
+</button>
+
+
+
+
+<h2>
+Available Events
+</h2>
+
+
+
+<table>
+
+
+<thead>
+
+<tr>
+
+<th>Image</th>
+
+<th>Title</th>
+
+<th>Date</th>
+
+<th>Action</th>
+
+</tr>
+
+</thead>
+
+
+<tbody id="eventTable">
+
+
+</tbody>
+
+
+</table>
+
+
+</div>
+
+
+
+
+
+<script src="Event.js"></script>
+
+<script src="Admin_auth.js"></script>
+
+<script>
+
+checkAdmin();
+
+</script>
+
+</body>
+
+</html>

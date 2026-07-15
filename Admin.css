@@ -1,0 +1,337 @@
+/* =========================
+ADMIN SYSTEM STYLE
+========================= */
+
+
+body{
+
+background:#f4f4f4;
+
+font-family:Arial, sans-serif;
+
+}
+
+
+
+/* LOGIN */
+
+
+.login-container{
+
+width:350px;
+
+margin:100px auto;
+
+background:white;
+
+padding:30px;
+
+border-radius:10px;
+
+box-shadow:0 5px 15px rgba(0,0,0,.2);
+
+text-align:center;
+
+}
+
+
+.login-container h1{
+
+color:#002147;
+
+margin-bottom:20px;
+
+}
+
+
+
+.login-container input{
+
+width:100%;
+
+padding:12px;
+
+margin:10px 0;
+
+border:1px solid #ccc;
+
+border-radius:5px;
+
+}
+
+
+
+.login-container button{
+
+width:100%;
+
+padding:12px;
+
+background:#002147;
+
+color:white;
+
+border:none;
+
+cursor:pointer;
+
+}
+
+
+
+.login-container button:hover{
+
+background:#D4A017;
+
+color:#002147;
+
+}
+
+
+
+/* ADMIN HEADER */
+
+
+.admin-header{
+
+background:#002147;
+
+color:white;
+
+padding:20px;
+
+display:flex;
+
+justify-content:space-between;
+
+align-items:center;
+
+}
+
+
+
+.admin-header h1{
+
+color:#D4A017;
+
+}
+
+
+
+/* DASHBOARD */
+
+
+.dashboard{
+
+display:grid;
+
+grid-template-columns:250px 1fr;
+
+min-height:80vh;
+
+}
+
+
+
+/* SIDEBAR */
+
+
+.admin-sidebar{
+
+background:#002147;
+
+padding:20px;
+
+}
+
+
+
+.admin-sidebar a{
+
+display:block;
+
+color:white;
+
+text-decoration:none;
+
+padding:15px;
+
+}
+
+
+
+.admin-sidebar a:hover{
+
+background:#D4A017;
+
+color:#002147;
+
+}
+
+
+
+
+/* CONTENT */
+
+
+.admin-content{
+
+padding:30px;
+
+}
+
+
+
+/* CARDS */
+
+
+.stat-cards{
+
+display:grid;
+
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+
+gap:20px;
+
+}
+
+
+
+.stat-card{
+
+background:white;
+
+padding:30px;
+
+border-radius:10px;
+
+border-top:5px solid #D4A017;
+
+text-align:center;
+
+}
+
+
+
+.stat-card h2{
+
+color:#002147;
+
+}
+
+
+
+/* TABLES */
+
+
+table{
+
+width:100%;
+
+border-collapse:collapse;
+
+background:white;
+
+}
+
+
+th{
+
+background:#002147;
+
+color:white;
+
+padding:15px;
+
+}
+
+
+td{
+
+padding:15px;
+
+border-bottom:1px solid #ddd;
+
+}
+
+
+
+/* BUTTONS */
+
+
+.btn{
+
+background:#002147;
+
+color:white;
+
+padding:10px 15px;
+
+border:none;
+
+cursor:pointer;
+
+border-radius:5px;
+
+}
+
+
+
+.btn:hover{
+
+background:#D4A017;
+
+color:#002147;
+
+}
+textarea{
+
+width:100%;
+
+height:120px;
+
+padding:15px;
+
+margin:10px 0;
+
+}
+
+
+
+input{
+
+padding:12px;
+
+width:100%;
+
+margin:10px 0;
+
+}
+
+
+
+.admin-content h2{
+
+color:#002147;
+
+margin:20px 0;
+
+}
+
+
+
+.action-btn{
+
+background:#D4A017;
+
+color:#002147;
+
+padding:8px;
+
+border:none;
+
+cursor:pointer;
+
+margin:5px;
+
+}
